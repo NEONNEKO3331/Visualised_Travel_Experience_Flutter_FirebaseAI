@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923883386841",
+    "project_id": "traveldestination-c178f",
+    "storage_bucket": "traveldestination-c178f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923883386841:android:d439a01407cd85b0104bc8",
+        "android_client_info": {
+          "package_name": "com.example.ai_travel_visualise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "Your API Key Here"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
